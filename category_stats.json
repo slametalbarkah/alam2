@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-31T19:03:48+07:00",
+  "total_articles": 354,
+  "by_category": {
+    "General": 333,
+    "AI & Tech": 7,
+    "Gadgets": 2,
+    "Business & Policy": 12
+  },
+  "top_sources": {
+    "Sciencedaily": 81,
+    "Nature": 39,
+    "Earth": 15,
+    "Grist": 15,
+    "Scientificamerican": 14,
+    "Outdoorlife": 13,
+    "Mongabay": 12,
+    "Co": 11,
+    "Carbonbrief": 11,
+    "Wetlands": 11,
+    "Insideclimatenews": 10,
+    "Oceana": 10,
+    "Org": 10,
+    "Coral": 10,
+    "Backpacker": 9
+  }
+}
