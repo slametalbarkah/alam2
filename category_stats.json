@@ -1,25 +1,25 @@
 {
-  "generated_at": "2027-01-02T14:33:07+07:00",
-  "total_articles": 470,
+  "generated_at": "2027-01-02T22:00:00+07:00",
+  "total_articles": 481,
   "by_category": {
-    "General": 446,
+    "Gadgets": 3,
+    "General": 456,
     "Business & Policy": 14,
-    "AI & Tech": 8,
-    "Gadgets": 2
+    "AI & Tech": 8
   },
   "top_sources": {
     "Sciencedaily": 95,
-    "Earth": 60,
+    "Earth": 66,
     "Nature": 43,
     "Mongabay": 26,
+    "Co": 22,
     "Outdoorlife": 22,
-    "Co": 20,
-    "Scientificamerican": 19,
+    "Scientificamerican": 21,
     "Grist": 15,
     "Carbonbrief": 13,
+    "Insideclimatenews": 12,
     "Focusingonwildlife": 12,
     "Backpacker": 11,
-    "Insideclimatenews": 11,
     "Wetlands": 11,
     "Oceana": 10,
     "Org": 10
