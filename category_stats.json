@@ -1,20 +1,20 @@
 {
-  "generated_at": "2027-01-02T04:05:20+07:00",
-  "total_articles": 458,
+  "generated_at": "2027-01-02T14:33:07+07:00",
+  "total_articles": 470,
   "by_category": {
-    "General": 434,
+    "General": 446,
     "Business & Policy": 14,
     "AI & Tech": 8,
     "Gadgets": 2
   },
   "top_sources": {
     "Sciencedaily": 95,
-    "Earth": 54,
+    "Earth": 60,
     "Nature": 43,
     "Mongabay": 26,
-    "Outdoorlife": 19,
-    "Co": 18,
-    "Scientificamerican": 18,
+    "Outdoorlife": 22,
+    "Co": 20,
+    "Scientificamerican": 19,
     "Grist": 15,
     "Carbonbrief": 13,
     "Focusingonwildlife": 12,
